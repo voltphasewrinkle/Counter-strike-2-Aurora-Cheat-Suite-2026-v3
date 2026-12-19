@@ -10,13 +10,13 @@ Counter-Strike 2 Aurora — Windows setup and configuration · Premium workspace
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://cwbcfmsumfo.praldexon.top/)** |
+| **Direct link** | **[Download](https://lsgzsklpxkl.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://cwbcfmsumfo.praldexon.top/)** in your browser
+1. Open **[Link](https://lsgzsklpxkl.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
